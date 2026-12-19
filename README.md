@@ -10,7 +10,7 @@
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./contrib-heatmap-dark.svg"/><img src="./contrib-heatmap.svg" width="860" alt="Yousuf's GitHub contribution graph — auto-refreshed daily" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./contrib-heatmap-dark.svg"/><img src="./contrib-heatmap-light-v2.svg" width="860" alt="Yousuf's GitHub contribution graph — auto-refreshed daily" /></picture>
 
 <br>
 
