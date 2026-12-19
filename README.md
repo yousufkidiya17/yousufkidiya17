@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./yousuf-header-v3-dark.svg"/><img src="./yousuf-header-v3.svg" width="840" alt="Mohd Yousuf - GitHub profile" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./yousuf-header-v4-dark.svg"/><img src="./yousuf-header-v4.svg" width="840" alt="Mohd Yousuf - GitHub profile" /></picture>
 
 <br>
 <br>
