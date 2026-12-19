@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./yousuf-header-v2-dark.svg"/><img src="./yousuf-header-v2.svg" width="840" alt="Mohd Yousuf - GitHub profile" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./yousuf-header-v3-dark.svg"/><img src="./yousuf-header-v3.svg" width="840" alt="Mohd Yousuf - GitHub profile" /></picture>
 
 <br>
 <br>
@@ -10,7 +10,7 @@
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./contrib-heatmap-dark.svg"/><img src="./contrib-heatmap-light-v2.svg" width="860" alt="Yousuf's GitHub contribution graph — auto-refreshed daily" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./contrib-heatmap-dark-v3.svg"/><img src="./contrib-heatmap-light-v3.svg" width="860" alt="Yousuf's GitHub contribution graph — auto-refreshed daily" /></picture>
 
 <br>
 
@@ -40,8 +40,8 @@
 <td width="50%"><a href="https://github.com/yousufkidiya17/opencode-local-api"><picture><source media="(prefers-color-scheme: dark)" srcset="./repo-opencode-local-api-dark.svg"/><img src="./repo-opencode-local-api.svg" width="100%" alt="opencode-local-api" /></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/yousufkidiya17/crawlpedia-cyber-entities"><picture><source media="(prefers-color-scheme: dark)" srcset="./repo-crawlpedia-cyber-entities-dark.svg"/><img src="./repo-crawlpedia-cyber-entities.svg" width="100%" alt="crawlpedia-cyber-entities" /></picture></a></td>
-<td width="50%"><a href="https://github.com/yousufkidiya17/agent-guardrails"><picture><source media="(prefers-color-scheme: dark)" srcset="./repo-agent-guardrails-dark.svg"/><img src="./repo-agent-guardrails.svg" width="100%" alt="agent-guardrails" /></picture></a></td>
+<td width="50%"><a href="https://github.com/yousufkidiya17/crawlpedia-cyber-entities"><picture><source media="(prefers-color-scheme: dark)" srcset="./repo-crawlpedia-cyber-entities-v2-dark.svg"/><img src="./repo-crawlpedia-cyber-entities-v2.svg" width="100%" alt="crawlpedia-cyber-entities" /></picture></a></td>
+<td width="50%"><a href="https://github.com/yousufkidiya17/agent-guardrails"><picture><source media="(prefers-color-scheme: dark)" srcset="./repo-agent-guardrails-v2-dark.svg"/><img src="./repo-agent-guardrails-v2.svg" width="100%" alt="agent-guardrails" /></picture></a></td>
 </tr>
 </table>
 
